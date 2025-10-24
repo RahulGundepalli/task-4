@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile-Friendly Website</title>
+    <link rel="stylesheet" href="/style.css">
+    
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">MobileFirst</div>
+                <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Responsive Web Design</h1>
+            <p>Learn how to create websites that look great on all devices using mobile-first approach and CSS media queries.</p>
+            <a href="#features" class="btn">Explore Features</a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile-First</h3>
+                    <p>Design for mobile devices first, then enhance for larger screens using progressive enhancement.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Media Queries</h3>
+                    <p>Use CSS media queries to apply different styles based on device characteristics.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📐</div>
+                    <h3>Flexible Layouts</h3>
+                    <p>Create fluid layouts using relative units like percentages, rem, and viewport units.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🖼️</div>
+                    <h3>Responsive Images</h3>
+                    <p>Ensure images scale appropriately and use modern formats for optimal performance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Performance</h3>
+                    <p>Optimize for fast loading times and smooth interactions on all devices.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Accessibility</h3>
+                    <p>Ensure your website is usable by people with disabilities on any device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Responsive Design</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Responsive web design is an approach to web design that makes web pages render well on a variety of devices and window or screen sizes.</p>
+                    <p>This approach uses:</p>
+                    <ul>
+                        <li>Fluid grids that use relative units like percentages</li>
+                        <li>Flexible images that scale within their containers</li>
+                        <li>CSS media queries to apply different styles based on device capabilities</li>
+                    </ul>
+                    <p>The mobile-first approach involves designing for the smallest screens first, then progressively enhancing the design for larger screens.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Devices showing responsive design">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2023 Mobile-Friendly Website. All rights reserved.</p>
+            <p>Created with ❤️ using mobile-first responsive design principles.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle mobile navigation
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.getElementById('main-nav').classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('main-nav').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
+
+
